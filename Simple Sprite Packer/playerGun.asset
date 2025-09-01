@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6c88e76926c9a64b92874e628e03a83, type: 3}
+  m_Name: playerGun
+  m_EditorClassIdentifier: 
+  m_Texture: {fileID: 2800000, guid: ac14eb57b270793439e9d3bb22c43919, type: 3}
+  m_Padding: 1
+  m_MaxSize: 4096
+  m_PackingMethod: 0
+  m_DefaultPivot: 0
+  m_DefaultCustomPivot: {x: 0.5, y: 0.5}
+  m_Sprites:
+  - source: {fileID: 21300000, guid: 9c84aeb182875184eb9afc048a4b383b, type: 3}
+    targetSprite: {fileID: 21300000, guid: ac14eb57b270793439e9d3bb22c43919, type: 3}
+  - source: {fileID: 21300000, guid: 4947b008a1e10f74d82f2c83ff8d98e4, type: 3}
+    targetSprite: {fileID: 21300002, guid: ac14eb57b270793439e9d3bb22c43919, type: 3}
+  - source: {fileID: 21300000, guid: 5df2575707f1e89458a8bf662b299342, type: 3}
+    targetSprite: {fileID: 21300004, guid: ac14eb57b270793439e9d3bb22c43919, type: 3}
+  m_PendingActions: []

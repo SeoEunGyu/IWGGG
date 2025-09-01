@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6c88e76926c9a64b92874e628e03a83, type: 3}
+  m_Name: solider
+  m_EditorClassIdentifier: 
+  m_Texture: {fileID: 2800000, guid: c490347cfaa8fdc4bb9855ac3ff807bd, type: 3}
+  m_Padding: 1
+  m_MaxSize: 4096
+  m_PackingMethod: 0
+  m_DefaultPivot: 0
+  m_DefaultCustomPivot: {x: 0.5, y: 0.5}
+  m_Sprites:
+  - source: {fileID: 21300000, guid: 327b40b33e8aec345a891b8de475faa2, type: 3}
+    targetSprite: {fileID: 21300000, guid: c490347cfaa8fdc4bb9855ac3ff807bd, type: 3}
+  - source: {fileID: 21300000, guid: a3daabeb4aee73a4fae94744d37d473b, type: 3}
+    targetSprite: {fileID: 21300002, guid: c490347cfaa8fdc4bb9855ac3ff807bd, type: 3}
+  - source: {fileID: 21300000, guid: 7bd54cd1378f1484fb230612c61fcff5, type: 3}
+    targetSprite: {fileID: 21300004, guid: c490347cfaa8fdc4bb9855ac3ff807bd, type: 3}
+  - source: {fileID: 21300000, guid: 75e7dc5997a424343a0f465bb600f55e, type: 3}
+    targetSprite: {fileID: 21300006, guid: c490347cfaa8fdc4bb9855ac3ff807bd, type: 3}
+  - source: {fileID: 21300000, guid: 47f0b45540a55774ea61d6595623c292, type: 3}
+    targetSprite: {fileID: 21300008, guid: c490347cfaa8fdc4bb9855ac3ff807bd, type: 3}
+  m_PendingActions: []

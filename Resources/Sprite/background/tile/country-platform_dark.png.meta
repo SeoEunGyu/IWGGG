@@ -1,0 +1,308 @@
+fileFormatVersion: 2
+guid: f6ae76642b4de9544b18f6e9ee323914
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5134155038466976316
+    second: country-platform_dark_0
+  - first:
+      213: 5807332820504448852
+    second: country-platform_dark_1
+  - first:
+      213: 7278776844723706664
+    second: country-platform_dark_2
+  - first:
+      213: 3119466680627683131
+    second: country-platform_dark_3
+  - first:
+      213: 561558080549844721
+    second: country-platform_dark_4
+  - first:
+      213: -4783987846252177968
+    second: country-platform_dark_5
+  - first:
+      213: 6828169991507165261
+    second: country-platform_dark_6
+  - first:
+      213: -1574942834602236500
+    second: country-platform_dark_7
+  - first:
+      213: 4746975462755357132
+    second: country-platform_dark_8
+  - first:
+      213: 1025773610265481379
+    second: country-platform_dark_9
+  - first:
+      213: 6221507347887796901
+    second: country-platform_dark_10
+  - first:
+      213: 7869734930570295033
+    second: country-platform_dark_11
+  - first:
+      213: -803084394390112086
+    second: country-platform_dark_12
+  - first:
+      213: -6941176349281356736
+    second: country-platform_dark_13
+  - first:
+      213: -4813973651322390821
+    second: country-platform_dark_14
+  - first:
+      213: -5556560296580897761
+    second: country-platform_dark_15
+  - first:
+      213: 9153013068099925122
+    second: country-platform_dark_16
+  - first:
+      213: -4982803849669819197
+    second: country-platform_dark_17
+  - first:
+      213: 5418063691478215185
+    second: country-platform_dark_18
+  - first:
+      213: 164779481476882498
+    second: country-platform_dark_19
+  - first:
+      213: 1707404935761796472
+    second: country-platform_dark_0
+  - first:
+      213: -8130368332768124775
+    second: country-platform_dark_1
+  - first:
+      213: 8032101231658846800
+    second: country-platform_dark_2
+  - first:
+      213: 756861278821726695
+    second: country-platform_dark_3
+  - first:
+      213: 5890715249517900663
+    second: country-platform_dark_4
+  - first:
+      213: -7877658025375966771
+    second: country-platform_dark_5
+  - first:
+      213: 3248497205023016740
+    second: country-platform_dark_6
+  - first:
+      213: 3771880303030003641
+    second: country-platform_dark_7
+  - first:
+      213: 5504663443123071546
+    second: country-platform_dark_8
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: country-platform_dark_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 71
+        width: 128
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9906540f3112b2f80800000000000000
+      internalID: -8130368332768124775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: country-platform_dark_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 71
+        width: 128
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ac009a381c77f60800000000000000
+      internalID: 8032101231658846800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: country-platform_dark_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9ba64b259e08a00800000000000000
+      internalID: 756861278821726695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: country-platform_dark_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f67ce7591e0bc700800000000000000
+      internalID: 561558080549844721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: country-platform_dark_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d55a56866cdb9db0800000000000000
+      internalID: -4783987846252177968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
